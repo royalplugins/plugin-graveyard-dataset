@@ -1,0 +1,177 @@
+slug,name,active_installs,last_updated,days_since_update,category,rating_percent,num_ratings,author,homepage,wp_org_url
+limit-login-attempts,Limit Login Attempts,300000,2023-04-04,1179,authentication,92,202,Automattic,http://devel.kostdoktorn.se/limit-login-attempts,https://wordpress.org/plugins/limit-login-attempts/
+layout-grid,Layout Grid Block,200000,2023-07-11,1081,block,94,13,Automattic,,https://wordpress.org/plugins/layout-grid/
+php-compatibility-checker,PHP Compatibility Checker,200000,2023-12-14,925,compat,54,131,WP Engine,https://wpengine.com,https://wordpress.org/plugins/php-compatibility-checker/
+addquicktag,AddQuicktag,100000,2021-05-20,1863,add buttons,94,44,Frank Bueltge,http://bueltge.de/wp-addquicktags-de-plugin/120/,https://wordpress.org/plugins/addquicktag/
+easy-google-fonts,Easy Google Fonts,100000,2021-07-23,1799,Google Fonts WordPress,92,218,Sunny Johal,https://wordpress.org/plugins/easy-google-fonts/,https://wordpress.org/plugins/easy-google-fonts/
+wp-downgrade,WP Downgrade | Specific Core Version,100000,2023-05-08,1145,core,96,169,Reisetiger,https://www.reisetiger.net,https://wordpress.org/plugins/wp-downgrade/
+woosidebars,WooSidebars,100000,2024-04-03,814,sidebars,78,48,WooThemes,http://woocommerce.com/woosidebars/,https://wordpress.org/plugins/woosidebars/
+disable-json-api,Disable REST API,90000,2023-09-14,1016,admin,96,38,Dave McHale,http://www.binarytemplar.com/disable-json-api,https://wordpress.org/plugins/disable-json-api/
+backupwordpress,BackUpWordPress,90000,2024-04-24,793,back up,94,1374,Tom Willmot,https://updraftplus.com/backupwordpress/?afref=744,https://wordpress.org/plugins/backupwordpress/
+invisible-recaptcha,Invisible reCaptcha for WordPress,80000,2020-04-07,2271,contact form 7 invisible reCaptcha,86,133,MihChe,,https://wordpress.org/plugins/invisible-recaptcha/
+php-code-widget,PHP Code Widget,80000,2022-03-30,1549,execphp,94,61,Samuel Wood (Otto),http://ottopress.com/wordpress-plugins/php-code-widget/,https://wordpress.org/plugins/php-code-widget/
+facebook-messenger-customer-chat,Facebook Chat Plugin &#8211; Live Chat Plugin for WordPress,80000,2022-07-05,1452,chat,70,303,Facebook,,https://wordpress.org/plugins/facebook-messenger-customer-chat/
+q2w3-fixed-widget,Fixed Widget and Sticky Elements for WordPress,80000,2023-03-30,1184,ads,94,261,monetizemore,https://wpadvancedads.com/fixed-widget-wordpress/,https://wordpress.org/plugins/q2w3-fixed-widget/
+heartbeat-control,Heartbeat Control,80000,2023-08-31,1030,admin-ajax,84,68,WP Media,https://wordpress.org/plugins/heartbeat-control/,https://wordpress.org/plugins/heartbeat-control/
+title-remover,Title Remover,70000,2021-06-03,1849,hide title,78,68,WPGurus,http://wpgurus.net/title-remover/,https://wordpress.org/plugins/title-remover/
+easy-theme-and-plugin-upgrades,Easy Theme and Plugin Upgrades,70000,2022-04-20,1528,theme,94,117,Chris Jean,http://wordpress.org/extend/plugins/easy-theme-and-plugin-upgrades/,https://wordpress.org/plugins/easy-theme-and-plugin-upgrades/
+async-javascript,Async JavaScript,70000,2023-06-22,1100,async,94,102,David Clough,https://autoptimize.com/,https://wordpress.org/plugins/async-javascript/
+hotjar,Hotjar,70000,2023-10-25,975,heatmaps,58,18,Hotjar,,https://wordpress.org/plugins/hotjar/
+advanced-excerpt,Advanced Excerpt,70000,2024-01-19,889,content,86,101,WPKube,http://wordpress.org/plugins/advanced-excerpt/,https://wordpress.org/plugins/advanced-excerpt/
+woocommerce-extra-checkout-fields-for-brazil,Brazilian Market on WooCommerce,70000,2024-02-17,860,brazil,96,515,Claudio Sanches,https://github.com/claudiosanches/woocommerce-extra-checkout-fields-for-brazil,https://wordpress.org/plugins/woocommerce-extra-checkout-fields-for-brazil/
+wp-show-posts,WP Show Posts,70000,2024-04-16,801,display posts shortcode,94,80,Tom,https://wpshowposts.com,https://wordpress.org/plugins/wp-show-posts/
+add-from-server,Add From Server,60000,2020-12-11,2023,admin,92,239,Dion Hulse,https://dd32.id.au/wordpress-plugins/add-from-server/,https://wordpress.org/plugins/add-from-server/
+column-shortcodes,Column Shortcodes,60000,2022-10-11,1354,column,96,134,Tobias Schutter,https://wordpress.org/plugins/column-shortcodes,https://wordpress.org/plugins/column-shortcodes/
+all-in-one-favicon,All In One Favicon,60000,2023-08-08,1053,admin,90,82,Garrett Grimm,http://www.techotronic.de/plugins/all-in-one-favicon/,https://wordpress.org/plugins/all-in-one-favicon/
+contact-form-7-add-confirm,Contact Form 7 add confirm,50000,2018-02-27,3041,contact,100,4,Yuichiro ABE,http://www.eyeta.jp/archives/908,https://wordpress.org/plugins/contact-form-7-add-confirm/
+option-tree,OptionTree,50000,2019-05-19,2595,meta boxes,94,105,Derek Herman,https://github.com/valendesigns/option-tree/,https://wordpress.org/plugins/option-tree/
+sakura-rs-wp-ssl,Easy SSL Plugin for SAKURA Rental Server,50000,2019-11-25,2405,ssl,0,0,sakurainternet,https://help.sakura.ad.jp/hc/ja/articles/115000047641,https://wordpress.org/plugins/sakura-rs-wp-ssl/
+portfolio-post-type,Portfolio Post Type,50000,2020-08-29,2127,portfolio,94,14,Devin Price,https://wptheming.com/portfolio-post-type/,https://wordpress.org/plugins/portfolio-post-type/
+html-editor-syntax-highlighter,HTML Editor Syntax Highlighter,50000,2024-03-16,832,code coloring,88,110,Peter Mukhortov,,https://wordpress.org/plugins/html-editor-syntax-highlighter/
+cms-tree-page-view,CMS Tree Page View,50000,2024-04-12,805,custom posts,98,361,Pär Thernström,https://github.com/jchristopher/cms-tree-page-view,https://wordpress.org/plugins/cms-tree-page-view/
+really-simple-csv-importer,Really Simple CSV Importer,40000,2017-11-28,3132,acf,98,107,Takuro Hishikawa,http://wordpress.org/plugins/really-simple-csv-importer/,https://wordpress.org/plugins/really-simple-csv-importer/
+revision-control,Revision Control,40000,2018-04-01,3008,admin,88,36,Dion Hulse,https://dd32.id.au/wordpress-plugins/revision-control/,https://wordpress.org/plugins/revision-control/
+wp-edit,WP Edit,40000,2018-10-15,2811,button,80,160,Josh,https://wpeditpro.com,https://wordpress.org/plugins/wp-edit/
+disable-google-fonts,Disable Google Fonts,40000,2019-02-24,2679,google fonts,88,42,Milan Dinić,https://milandinic.com/wordpress/plugins/disable-google-fonts/,https://wordpress.org/plugins/disable-google-fonts/
+upload-max-file-size,Increase Maximum Upload File Size,40000,2023-08-14,1047,increase file size limit,78,101,WP Media,https://wordpress.org/plugins/upload-max-file-size/,https://wordpress.org/plugins/upload-max-file-size/
+wp-extra-file-types,WP Extra File Types,40000,2023-10-28,972,file type,68,39,davide.airaghi,http://www.airaghi.net/en/2015/01/02/wordpress-custom-mime-types/,https://wordpress.org/plugins/wp-extra-file-types/
+underconstruction,underConstruction,40000,2024-03-08,840,construction,90,111,Garrett Grimm,https://wordpress.org/plugins/underconstruction/,https://wordpress.org/plugins/underconstruction/
+exclude-pages,Exclude Pages,30000,2017-11-28,3132,exclude pages,98,47,Simon Wheatley,http://wordpress.org/extend/plugins/exclude-pages/,https://wordpress.org/plugins/exclude-pages/
+selfhost-google-fonts,Self-Hosted Google Fonts,30000,2018-06-15,2933,dsgvo,96,40,asadkn,,https://wordpress.org/plugins/selfhost-google-fonts/
+hide-title,Hide Title,30000,2019-05-22,2592,title,74,87,Dojo Digital,http://dojodigital.com,https://wordpress.org/plugins/hide-title/
+wp-updates-notifier,WP Updates Notifier,30000,2020-02-14,2324,admin,84,35,Scott Cariss,https://github.com/l3rady/wp-updates-notifier,https://wordpress.org/plugins/wp-updates-notifier/
+lightweight-social-icons,Lightweight Social Icons,30000,2020-03-18,2291,social icon widget,94,63,Tom,http://generatepress.com/lightweight-social-icons,https://wordpress.org/plugins/lightweight-social-icons/
+title-and-nofollow-for-links,Title and Nofollow For Links (Classic Editor),30000,2023-02-03,1239,checkbox,90,23,WPKube,http://wordpress.org/plugins/title-and-nofollow-for-links/,https://wordpress.org/plugins/title-and-nofollow-for-links/
+export-media-library,Export Media Library,30000,2023-04-05,1178,download,98,48,Andrej Pavlovic,https://github.com/massedge/wordpress-plugin-export-media-library,https://wordpress.org/plugins/export-media-library/
+ajax-thumbnail-rebuild,AJAX Thumbnail Rebuild,30000,2023-05-03,1150,admin,96,90,junkcoder,https://wordpress.org/plugins/ajax-thumbnail-rebuild/,https://wordpress.org/plugins/ajax-thumbnail-rebuild/
+display-php-version,Display PHP Version,30000,2023-05-16,1137,admin,98,35,David Gwyer,,https://wordpress.org/plugins/display-php-version/
+scripts-n-styles,Scripts n Styles,30000,2023-06-06,1116,admin,88,30,WraithKenny,https://www.unfocus.com/projects/scripts-n-styles/,https://wordpress.org/plugins/scripts-n-styles/
+jetsticky-for-elementor,JetSticky For Elementor,30000,2023-08-24,1037,elementor,74,18,jetmonsters,,https://wordpress.org/plugins/jetsticky-for-elementor/
+ts-webfonts-for-sakura,TS Webfonts for さくらのレンタルサーバ,30000,2024-02-14,863,font,54,3,sakurainternet,https://help.sakura.ad.jp/rs/2185/,https://wordpress.org/plugins/ts-webfonts-for-sakura/
+site-offline,Site Offline Or Coming Soon Or Maintenance Mode,30000,2024-03-20,828,admin,96,398,chandrashekharsahu,http://www.freehtmldesigns.com/blog,https://wordpress.org/plugins/site-offline/
+recaptcha-for-mw-wp-form,reCAPTCHA for MW WP Form,30000,2024-05-09,778,form,74,3,Masahiro NAKASHIMA,https://github.com/kanakogi/recaptcha-for-mw-wp-form,https://wordpress.org/plugins/recaptcha-for-mw-wp-form/
+block-options,Gutenberg Block Editor Toolkit – EditorsKit,30000,2024-05-28,759,blocks,92,175,Munir Kamal,https://editorskit.com/,https://wordpress.org/plugins/block-options/
+social-media-widget,Social Media Widget,30000,2024-06-10,746,facebook,78,84,Blink Web Effects,http://wordpress.org/extend/plugins/social-media-widget/,https://wordpress.org/plugins/social-media-widget/
+my-plugins,My-Plugins,20000,2013-07-02,4742,list,20,1,matejn,http://wordpress.org/extend/plugins/my-plugins/,https://wordpress.org/plugins/my-plugins/
+external-thumbnail,External Thumbnail,20000,2016-06-17,3661,external featured image,100,2,mrtaiw,http://thucdem.mobi,https://wordpress.org/plugins/external-thumbnail/
+link-manager,Link Manager,20000,2017-11-28,3132,blogroll,90,33,Andrew Nacin,,https://wordpress.org/plugins/link-manager/
+tinymce-templates,TinyMCE Templates,20000,2017-11-28,3132,template,94,9,Takayuki Miyauchi,http://miya0001.github.io/tinymce-templates/,https://wordpress.org/plugins/tinymce-templates/
+seo-image,SEO Friendly Images,20000,2017-11-28,3132,admin,60,59,Vladimir Prelovac,http://www.prelovac.com/vladimir/wordpress-plugins/seo-friendly-images,https://wordpress.org/plugins/seo-image/
+granular-controls-for-elementor,Granular Controls For Elementor,20000,2018-03-29,3011,Accordion off,84,25,NoreWP,https://github.com/norewp/granular-controls-elementor,https://wordpress.org/plugins/granular-controls-for-elementor/
+disable-feeds,Disable Feeds,20000,2018-03-30,3010,Atom,94,31,WPDeveloper,https://wordpress.org/plugins/disable-feeds/,https://wordpress.org/plugins/disable-feeds/
+multiple-post-thumbnails,Multiple Post Thumbnails,20000,2018-11-26,2769,featured image,94,42,Chris Scott,http://wordpress.org/extend/plugins/multiple-post-thumbnails/,https://wordpress.org/plugins/multiple-post-thumbnails/
+cookies-for-comments,Cookies for Comments,20000,2019-06-04,2579,comments,98,18,Donncha O Caoimh (a11n),http://ocaoimh.ie/cookies-for-comments/,https://wordpress.org/plugins/cookies-for-comments/
+add-category-to-pages,Add Category to Pages,20000,2019-10-19,2442,category,94,30,a.ankit,https://thewphosting.com/add-categories-tags-pages-wordpress/,https://wordpress.org/plugins/add-category-to-pages/
+elegro-payment,elegro Crypto Payment,20000,2019-11-22,2408,automatic cryptocurrency exchange,100,12,nikotech,,https://wordpress.org/plugins/elegro-payment/
+oh-add-script-header-footer,SOGO Add Script to Individual Pages Header Footer,20000,2020-01-20,2349,footer,86,31,SOGO,http://sogo.co.il,https://wordpress.org/plugins/oh-add-script-header-footer/
+re-add-text-justify-button,Re-Add Text Justify Button,20000,2020-08-21,2135,justify,100,4,Salvatore Cordiano,https://github.com/salvatorecordiano/re-add-text-justify-button/,https://wordpress.org/plugins/re-add-text-justify-button/
+cf7-phone-mask-field,Contact Form 7 &#8211; Phone mask field,20000,2021-01-07,1996,contact form 7,88,24,Ruslan Heorhiiev,,https://wordpress.org/plugins/cf7-phone-mask-field/
+wp-maximum-execution-time-exceeded,WP Maximum Execution Time Exceeded,20000,2021-01-25,1978,error,96,9,Johnnie,http://johnniejodelljr.com/wp-aximum-execution-time-exceeded/,https://wordpress.org/plugins/wp-maximum-execution-time-exceeded/
+dash-notifier,Dash Notifier,20000,2021-03-26,1918,dashboard notify,0,0,LiteSpeed Technologies,https://github.com/litespeedtech/wp-dashboard-notifier,https://wordpress.org/plugins/dash-notifier/
+automatic-updater,Advanced Automatic Updates,20000,2021-06-04,1848,core,94,61,Gary Pendergast,http://pento.net/projects/automatic-updater-for-wordpress/,https://wordpress.org/plugins/automatic-updater/
+pushpress,PuSHPress,20000,2022-03-04,1575,pubsubhubbub,72,5,Joseph Scott,https://automattic.com,https://wordpress.org/plugins/pushpress/
+visual-form-builder,Visual Form Builder,20000,2022-05-27,1491,contact form,82,318,Matthew Muro,https://wordpress.org/plugins/visual-form-builder/,https://wordpress.org/plugins/visual-form-builder/
+quick-adsense,Quick Adsense,20000,2022-06-05,1482,adsense,78,74,Namith Jawahar,http://quickadsense.com/,https://wordpress.org/plugins/quick-adsense/
+auto-upload-images,Auto Upload Images,20000,2022-12-16,1288,auto,86,106,Ali Irani,https://irani.im/wp-auto-upload-images.html,https://wordpress.org/plugins/auto-upload-images/
+simple-taxonomy-ordering,Simple Taxonomy Ordering,20000,2023-03-22,1192,admin,98,28,Evan Herman,http://www.yikesinc.com,https://wordpress.org/plugins/simple-taxonomy-ordering/
+jivochat,JivoChat Live Chat &#8211; WP live chat plugin for WordPress,20000,2023-10-25,975,free live chat,98,709,JivoChat,https://jivochat.com/,https://wordpress.org/plugins/jivochat/
+theme-check,Theme Check,20000,2023-12-20,919,guidelines,96,195,WordPress.org,https://github.com/WordPress/theme-check/,https://wordpress.org/plugins/theme-check/
+mega-addons-for-visual-composer,Mega Addons For WPBakery Page Builder,20000,2024-01-11,897,all in one plugin,84,57,nasir179125,https://addons.topdigitaltrends.net/,https://wordpress.org/plugins/mega-addons-for-visual-composer/
+hide-admin-notices,Hide Admin Notices,20000,2024-02-18,859,hide admin notices,92,20,PontetLabs,https://pontetlabs.com/hide-admin-notices,https://wordpress.org/plugins/hide-admin-notices/
+material-design-icons-for-elementor,Material Design Icons for Page Builders,20000,2024-03-20,828,beaver builder,100,5,Photon WP,https://github.com/photon-wp/material-design-icons-for-elementor,https://wordpress.org/plugins/material-design-icons-for-elementor/
+spiderblocker,Spider Blocker,20000,2024-05-07,780,Apache,80,5,Niteo,,https://wordpress.org/plugins/spiderblocker/
+yotuwp-easy-youtube-embed,"Video Gallery &#8211; YouTube Playlist, Channel Gallery by YotuWP",20000,2024-06-25,731,youtube channel,94,321,yotuwp,https://www.yotuwp.com/,https://wordpress.org/plugins/yotuwp-easy-youtube-embed/
+seo-ultimate,SEO Ultimate,10000,2016-11-03,3522,google,76,98,Jeffrey L. Smith,http://www.seodesignsolutions.com/wordpress-seo/,https://wordpress.org/plugins/seo-ultimate/
+wp-missed-schedule-posts,WP Missed Schedule Posts,10000,2017-07-20,3263,Future,60,6,NewVariable,,https://wordpress.org/plugins/wp-missed-schedule-posts/
+dashboard-notepad,Dashboard Notepad,10000,2017-07-30,3253,dashboard,92,12,Stephanie Leary,http://sillybean.net/code/wordpress/dashboard-notepad/,https://wordpress.org/plugins/dashboard-notepad/
+options-framework,Options Framework,10000,2017-11-01,3159,options,96,27,Devin Price,http://wptheming.com,https://wordpress.org/plugins/options-framework/
+audit-trail,Audit Trail,10000,2017-11-28,3132,admin,56,4,John Godley,http://urbangiraffe.com/plugins/audit-trail/,https://wordpress.org/plugins/audit-trail/
+search-everything,Search Everything,10000,2017-11-28,3132,category exclusion,82,86,Sovrn,http://wordpress.org/plugins/search-everything/,https://wordpress.org/plugins/search-everything/
+wp-jalali,wp-jalali,10000,2017-11-28,3132,Afghan,80,21,mani_monaj,http://wp-persian.com/wp-jalali,https://wordpress.org/plugins/wp-jalali/
+breadcrumb-trail,Breadcrumb Trail,10000,2017-11-28,3132,breadcrumbs,86,30,Justin Tadlock,https://themehybrid.com/plugins/breadcrumb-trail,https://wordpress.org/plugins/breadcrumb-trail/
+lockdown-wp-admin,Lockdown WP Admin,10000,2017-11-28,3132,lockdown,78,54,Sean Fisher,http://seanfisher.co/lockdown-wp-admin/,https://wordpress.org/plugins/lockdown-wp-admin/
+uber-login-logo,Uber Login Logo,10000,2017-11-28,3132,admin,98,41,uberweb,http://www.uberweb.com.au/uber-login-logo-wordpress-plugin/,https://wordpress.org/plugins/uber-login-logo/
+yandex-metrika,Яндекс Метрика,10000,2017-11-28,3132,analytics,90,15,Konstantin Kovshenin,,https://wordpress.org/plugins/yandex-metrika/
+featured-video-plus,Featured Video Plus,10000,2017-11-28,3132,featured,96,80,Alex,http://yrnxt.com/wordpress/featured-video-plus/,https://wordpress.org/plugins/featured-video-plus/
+parent-category-toggler,Parent Category Toggler,10000,2017-11-28,3132,category,96,15,Ben Lobaugh (blobaugh),http://wordpress.org/extend/plugins/parent-category-toggler/,https://wordpress.org/plugins/parent-category-toggler/
+use-google-libraries,Use Google Libraries,10000,2017-11-28,3132,cdn,88,47,Jason Penney,http://jasonpenney.net/wordpress-plugins/use-google-libraries/,https://wordpress.org/plugins/use-google-libraries/
+rest-api,WordPress REST API (Version 2),10000,2017-11-28,3132,api,84,34,Ryan McCue,https://github.com/WP-API/WP-API,https://wordpress.org/plugins/rest-api/
+disable-real-mime-check,Disable Real MIME Check,10000,2017-11-28,3132,media,98,34,Sergey Biryukov,https://core.trac.wordpress.org/ticket/39550,https://wordpress.org/plugins/disable-real-mime-check/
+custom-post-template,Custom Post Template,10000,2017-11-28,3132,post,96,43,Simon Wheatley,http://wordpress.org/extend/plugins/custom-post-template/,https://wordpress.org/plugins/custom-post-template/
+contact-form-7-success-page-redirects,Contact Form 7 &#8211; Success Page Redirects,10000,2017-11-28,3132,cf7,84,27,Ryan Nevius,,https://wordpress.org/plugins/contact-form-7-success-page-redirects/
+scroll-back-to-top,Scroll Back To Top,10000,2017-11-28,3132,back to top,84,56,joesexton00,http://www.webtipblog.com/scroll-back-top-wordpress-plugin/,https://wordpress.org/plugins/scroll-back-to-top/
+wp-realtime-sitemap,WP Realtime Sitemap,10000,2017-11-28,3132,map,92,25,Rincewind,http://goo.gl/ri9xU,https://wordpress.org/plugins/wp-realtime-sitemap/
+gravity-forms-no-captcha-recaptcha,Gravity Forms No CAPTCHA reCAPTCHA,10000,2017-11-28,3132,captcha,96,26,folkhack,https://github.com/folkhack/Gravity-Forms-No-CAPTCHA-reCAPTCHA,https://wordpress.org/plugins/gravity-forms-no-captcha-recaptcha/
+easy-twitter-feed-widget,Easy Twitter Feed Widget Plugin,10000,2017-12-20,3110,feed,74,55,DesignOrbital,https://designorbital.com/easy-twitter-feed-widget/,https://wordpress.org/plugins/easy-twitter-feed-widget/
+advanced-image-styles,Advanced Image Styles,10000,2018-02-10,3058,editor,92,65,Gregory Cornelius,,https://wordpress.org/plugins/advanced-image-styles/
+simple-map,Simple Map,10000,2018-03-11,3029,address,94,12,Takayuki Miyauchi,https://github.com/miya0001/simple-map,https://wordpress.org/plugins/simple-map/
+woocommerce-grid-list-toggle,WooCommerce Grid / List toggle,10000,2018-05-11,2968,ecommerce,76,31,James Koster,,https://wordpress.org/plugins/woocommerce-grid-list-toggle/
+bootstrap-for-contact-form-7,Bootstrap for Contact Form 7,10000,2018-05-24,2955,bootstrap,96,26,Felix Arntz,https://wordpress.org/plugins/bootstrap-for-contact-form-7/,https://wordpress.org/plugins/bootstrap-for-contact-form-7/
+hide-featured-image,Hide Featured Image,10000,2018-05-28,2951,featured,72,81,shahpranaf,http://shahpranav.com/2015/05/hide-featured-image-on-single-post/,https://wordpress.org/plugins/hide-featured-image/
+tinymce-clear-buttons,TinyMCE Clear Float,10000,2018-08-01,2886,clear,100,6,Philipp Bammes,https://wordpress.org/plugins/tinymce-clear-buttons/,https://wordpress.org/plugins/tinymce-clear-buttons/
+remove-yoast-seo-comments,Remove Yoast SEO Comments,10000,2018-09-25,2831,remove comments,76,16,Mitch,https://wordpress.org/plugins/remove-yoast-seo-comments/,https://wordpress.org/plugins/remove-yoast-seo-comments/
+lazy-load,Lazy Load,10000,2018-11-22,2773,front-end optimization,80,53,Automattic,,https://wordpress.org/plugins/lazy-load/
+shortcode-ui,Shortcake (Shortcode UI),10000,2019-01-16,2718,shortcodes,82,24,Daniel Bachhuber,,https://wordpress.org/plugins/shortcode-ui/
+lightweight-grid-columns,Lightweight Grid Columns,10000,2019-03-14,2661,columns,98,42,Tom,https://generatepress.com,https://wordpress.org/plugins/lightweight-grid-columns/
+posts-in-page,Posts in Page,10000,2019-05-13,2601,custom post types,88,86,ivycat,https://ivycat.com/wordpress/wordpress-plugins/posts-in-page/,https://wordpress.org/plugins/posts-in-page/
+video-user-manuals,Video User Manuals,10000,2019-06-02,2581,manual,90,2,markethax,https://markethax.com/plugins-wordpress/video-user-manuals,https://wordpress.org/plugins/video-user-manuals/
+g-meta-keywords,G Meta Keywords,10000,2019-06-19,2564,g meta keywords,100,9,Sinan Yorulmaz,https://demo.grana.com.tr/web/wordpress/plugin/g-meta-keywords/,https://wordpress.org/plugins/g-meta-keywords/
+shortcodes-to-show-or-hide-content,Show/Hide Content at Set Time,10000,2019-10-01,2460,active,98,33,Dave Clements,https://github.com/theukedge/shortcodes-to-show-or-hide-content,https://wordpress.org/plugins/shortcodes-to-show-or-hide-content/
+wp-no-base-permalink,WP No Base Permalink,10000,2020-05-06,2242,BASE,82,16,Sergio,https://wordpress.org/plugins/wp-no-base-permalink/,https://wordpress.org/plugins/wp-no-base-permalink/
+popup-trigger-url-for-elementor-pro,Popup Trigger URL for Elementor Pro,10000,2020-06-16,2201,,92,19,sukiwp,http://wordpress.org/plugins/popup-trigger-url-for-elementor-pro,https://wordpress.org/plugins/popup-trigger-url-for-elementor-pro/
+ot-flatsome-vertical-menu,OT Flatsome Vertical Menu,10000,2020-06-17,2200,flatsome,94,22,thinhbg59,https://thinhdev.com/plugins/ot-flatsome-vertical-menu,https://wordpress.org/plugins/ot-flatsome-vertical-menu/
+woocommerce-pagseguro,Claudio Sanches &#8211; PagSeguro for WooCommerce,10000,2020-08-10,2146,pagseguro,98,913,Claudio Sanches,https://github.com/claudiosanches/woocommerce-pagseguro,https://wordpress.org/plugins/woocommerce-pagseguro/
+zopim-live-chat,Zendesk Chat,10000,2020-08-20,2136,chat,80,27,zendesk_official,http://www.zendesk.com/chat?iref=wp_plugin,https://wordpress.org/plugins/zopim-live-chat/
+qty-increment-buttons-for-woocommerce,Qty Increment Buttons for WooCommerce,10000,2020-08-21,2135,buttons,100,319,taisho,,https://wordpress.org/plugins/qty-increment-buttons-for-woocommerce/
+woocommerce-colors,WooCommerce Colors,10000,2020-08-27,2129,shortcodes,64,31,Claudio Sanches,http://wordpress.org/plugins/woocommerce-colors/,https://wordpress.org/plugins/woocommerce-colors/
+woocommerce-shortcodes,WooCommerce Shortcodes,10000,2020-08-27,2129,shortcodes,86,6,Claudio Sanches,https://www.woothemes.com/,https://wordpress.org/plugins/woocommerce-shortcodes/
+jquery-pin-it-button-for-images,jQuery Pin It Button for Images,10000,2020-10-01,2094,button,92,305,mrsztuczkens,https://highfiveplugins.com/jpibfi/jquery-pin-it-button-for-images-documentation/,https://wordpress.org/plugins/jquery-pin-it-button-for-images/
+goodbye-captcha,WPBruiser {no- Captcha anti-Spam},10000,2020-10-14,2081,anti-spam,92,213,MihChe,http://www.wpbruiser.com,https://wordpress.org/plugins/goodbye-captcha/
+sidebar-login,Sidebar Login,10000,2020-10-17,2078,login,90,78,Mike Jolley,http://wordpress.org/extend/plugins/sidebar-login/,https://wordpress.org/plugins/sidebar-login/
+robots-txt-editor,Robots.txt Editor,10000,2021-01-16,1987,crawler,90,8,Processby,,https://wordpress.org/plugins/robots-txt-editor/
+wp-author-date-and-meta-remover,"WP Author, Date and Meta Remover",10000,2021-01-25,1978,author,64,25,Johnnie,http://wpadmrproplus.com,https://wordpress.org/plugins/wp-author-date-and-meta-remover/
+social-icons,Social Icons,10000,2021-02-08,1964,brands,90,15,ThemeGrill,https://themegrill.com/plugins/social-icons/,https://wordpress.org/plugins/social-icons/
+multiple-domain,Multiple Domain,10000,2021-04-11,1902,domains,96,28,Javik,https://github.com/straube/multiple-domain,https://wordpress.org/plugins/multiple-domain/
+search-by-sku-for-woocommerce,Search by SKU for Woocommerce,10000,2021-07-16,1806,ecommerce,92,85,mattsgarage,http://www.mattyl.co.uk/2012/12/11/woocommerce-plugin-to-search-products-by-sku/,https://wordpress.org/plugins/search-by-sku-for-woocommerce/
+easy-custom-sidebars,Easy Custom Sidebars,10000,2021-07-23,1799,create sidebars,82,40,Sunny Johal,https://wordpress.org/plugins/easy-custom-sidebars/,https://wordpress.org/plugins/easy-custom-sidebars/
+button-visually-impaired,Button visually impaired,10000,2021-09-01,1759,accessible,98,26,veks,http://bvi.isvek.ru/,https://wordpress.org/plugins/button-visually-impaired/
+public-post-preview-configurator,Public Post Preview Configurator,10000,2021-09-23,1737,configuration,100,3,bjoerne,http://www.bjoerne.com,https://wordpress.org/plugins/public-post-preview-configurator/
+sticky-header-oceanwp,Oceanwp sticky header,10000,2021-10-22,1708,header,82,24,קידום ובניית אתרים,,https://wordpress.org/plugins/sticky-header-oceanwp/
+wp-tab-widget,WP Tab Widget,10000,2022-01-26,1612,ajax tabs,86,33,MyThemeShop,http://mythemeshop.com/plugins/wp-tab-widget/,https://wordpress.org/plugins/wp-tab-widget/
+accordion-blocks,Accordion Blocks,10000,2022-02-07,1600,Accordion,100,36,philbuchanan,https://github.com/philbuchanan/Accordion-Blocks,https://wordpress.org/plugins/accordion-blocks/
+wp-notification-bars,WP Notification Bars,10000,2022-02-28,1579,alert,74,41,MyThemeShop,https://mythemeshop.com/plugins/wp-notification-bars/,https://wordpress.org/plugins/wp-notification-bars/
+plugins-garbage-collector,Plugins Garbage Collector (Database Cleanup),10000,2022-04-03,1545,clear,88,92,Vladimir Garagulya,http://www.shinephp.com/plugins-garbage-collector-wordpress-plugin/,https://wordpress.org/plugins/plugins-garbage-collector/
+bulk-page-creator,Bulk Page Creator,10000,2022-05-07,1511,add pages,96,45,DaganLev,https://solid-code.co.uk/,https://wordpress.org/plugins/bulk-page-creator/
+tag-pages,Tag Pages,10000,2022-06-24,1463,pages,98,18,BjornW,https://burobjorn.nl,https://wordpress.org/plugins/tag-pages/
+adjust-admin-categories,Adjust Admin Categories,10000,2022-06-27,1460,admin,100,4,Masahiro NAKASHIMA,http://www.kigurumi.asia/imake/3603/,https://wordpress.org/plugins/adjust-admin-categories/
+disable-big-image-threshold,Disable &quot;BIG Image&quot; Threshold,10000,2022-08-02,1424,big images,84,35,Jonathan Desrosiers,https://wordpress.org/plugins/disable-big-image-threshold,https://wordpress.org/plugins/disable-big-image-threshold/
+related-posts-flatsome,Related Posts Flatsome,10000,2022-08-22,1404,atweb.vn,100,2,Minh Tiến,https://atweb.vn/,https://wordpress.org/plugins/related-posts-flatsome/
+gf-form-multicolumn,Multiple Columns for Gravity Forms,10000,2022-09-12,1383,gravity forms,88,29,WebHolism,https://wordpress.org/plugins/gf-form-multicolumn/,https://wordpress.org/plugins/gf-form-multicolumn/
+wp-insert,Wp-Insert,10000,2023-02-08,1234,adsense,90,142,Namith Jawahar,http://www.wp-insert.smartlogix.co.in/,https://wordpress.org/plugins/wp-insert/
+wd-instagram-feed,10WebSocial,10000,2023-02-09,1233,,90,352,10Web,https://10web.io/plugins/wordpress-instagram-feed/?utm_source=instagram_feed&utm_medium=free_plugin,https://wordpress.org/plugins/wd-instagram-feed/
+tc-custom-javascript,TC Custom JavaScript,10000,2023-02-24,1218,custom javascript,100,8,Tiny Code,,https://wordpress.org/plugins/tc-custom-javascript/
+blank-slate,Blank Slate,10000,2023-03-10,1204,blank,100,23,Aaron Reimann,https://wpblankslate.com,https://wordpress.org/plugins/blank-slate/
+show-hidecollapse-expand,Show-Hide / Collapse-Expand,10000,2023-03-19,1195,collapse,92,20,buntegiraffe,http://showhide.bunte-giraffe.de,https://wordpress.org/plugins/show-hidecollapse-expand/
+wufoo-shortcode,Wufoo Shortcode,10000,2023-03-22,1192,form,88,5,wronganswersonly,,https://wordpress.org/plugins/wufoo-shortcode/
+simple-full-screen-background-image,Simple Full Screen Background Image,10000,2023-03-29,1185,background,88,45,AMP-MODE,https://fullscreenbackgroundimages.com/,https://wordpress.org/plugins/simple-full-screen-background-image/
+wp-shortcode,WP Shortcode by MyThemeShop,10000,2023-04-04,1179,buttons,68,8,MyThemeShop,http://mythemeshop.com/,https://wordpress.org/plugins/wp-shortcode/
+advanced-tinymce-configuration,Advanced TinyMCE Configuration,10000,2023-04-10,1173,editor,96,12,Andrew Ozz,http://www.laptoptips.ca/projects/advanced-tinymce-configuration/,https://wordpress.org/plugins/advanced-tinymce-configuration/
+wp-content-copy-protection,WP Content Copy Protection,10000,2023-06-27,1095,content-protection,70,163,tychesoftwares,https://www.tychesoftwares.com/premium-plugins/,https://wordpress.org/plugins/wp-content-copy-protection/
+italy-cookie-choices,Italy Cookie Choices (for EU Cookie Law &amp; Cookie Notice),10000,2023-07-24,1068,cookie choices,90,35,overclokk,https://github.com/ItalyCookieChoices/italy-cookie-choices,https://wordpress.org/plugins/italy-cookie-choices/
+wp-serverinfo,WP-ServerInfo,10000,2023-08-09,1052,mysql,96,17,Lester Chan,https://lesterchan.net/portfolio/programming/php/,https://wordpress.org/plugins/wp-serverinfo/
+kt-tinymce-color-grid,Central Color Palette,10000,2023-08-16,1045,color,98,57,"Tessa (they/them), AuRise Creative",https://wordpress.org/plugins/kt-tinymce-color-grid,https://wordpress.org/plugins/kt-tinymce-color-grid/
+meks-easy-instagram-widget,Meks Easy Photo Feed Widget,10000,2023-09-11,1019,Instagram,76,12,Meks,,https://wordpress.org/plugins/meks-easy-instagram-widget/
+wc-password-strength-settings,Password Strength Settings for WooCommerce,10000,2023-10-11,989,accounts,90,24,Danny Santoro,https://danielsantoro.com/project/woocommerce-password-strength-settings-plugin,https://wordpress.org/plugins/wc-password-strength-settings/
+disable-theme-and-plugin-auto-update-emails,Disable Theme and Plugin Auto-Update Emails,10000,2023-10-24,976,email,100,10,KZeni,https://wordpress.org/plugins/disable-theme-and-plugin-auto-update-emails/,https://wordpress.org/plugins/disable-theme-and-plugin-auto-update-emails/
+animated-typing-effect,Typing Effect,10000,2023-10-26,974,animated typing effect,86,28,93digital,http://93digital.co.uk/,https://wordpress.org/plugins/animated-typing-effect/
+disable-right-click-for-wp,Disable Right Click For WP,10000,2023-11-26,943,copyright protection,86,42,Aftab Ali Muni,,https://wordpress.org/plugins/disable-right-click-for-wp/
+acf-theme-code,ACF Theme Code for Advanced Custom Fields,10000,2023-11-28,941,acf,100,42,Aaron Rutley,https://hookturn.io/downloads/acf-theme-code-pro/,https://wordpress.org/plugins/acf-theme-code/
+create-and-assign-categories-for-pages,Create And Assign Categories For Pages,10000,2024-01-19,889,add category,94,10,sandeepsinghhdp,http://jobdeoz.com/,https://wordpress.org/plugins/create-and-assign-categories-for-pages/
+pdfjs-viewer-for-elementor,PDF viewer for Elementor &amp; Gutenberg,10000,2024-01-24,884,block-editor,100,3,Kaz Kadalashvili,https://github.com/kazbekkadalashvili/pdfjs-viewer-for-elementor,https://wordpress.org/plugins/pdfjs-viewer-for-elementor/
+delete-pending-comments,Delete Pending Comments,10000,2024-01-28,880,comments,94,94,Sudar Muthu,https://bulkwp.com,https://wordpress.org/plugins/delete-pending-comments/
+wp-help,WP Help,10000,2024-04-20,797,client sites,96,54,Mark Jaquith,http://txfx.net/wordpress-plugins/wp-help/,https://wordpress.org/plugins/wp-help/
+nofollow-for-external-link,Nofollow for external link,10000,2024-04-28,789,link,76,36,CyberNetikz,http://www.cybernetikz.com,https://wordpress.org/plugins/nofollow-for-external-link/
+wf-cookie-consent,WF Cookie Consent,10000,2024-06-11,745,compliance,100,27,wunderfarm,http://www.wunderfarm.com/plugins/wf-cookie-consent,https://wordpress.org/plugins/wf-cookie-consent/
+cyclone-demo-importer,Cyclone Demo Importer,10000,2024-06-18,738,demo data,0,0,Cyclone Themes,,https://wordpress.org/plugins/cyclone-demo-importer/
+genesis-columns-advanced,Genesis Columns Advanced,10000,2024-06-23,733,columns,96,25,Nick Diego,https://www.nickdiego.com/plugins/genesis-columns-advanced,https://wordpress.org/plugins/genesis-columns-advanced/
+wp-change-default-from-email,WP Change Default From Email,10000,2024-06-23,733,change default from email,96,21,Subodh Ghulaxe,https://wordpress.org/plugins/wp-change-default-from-email/,https://wordpress.org/plugins/wp-change-default-from-email/

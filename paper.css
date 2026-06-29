@@ -1,0 +1,120 @@
+@page {
+  size: Letter;
+  margin: 1in;
+}
+
+html, body {
+  font-family: "Cambria", "Times New Roman", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.45;
+  color: #111;
+  max-width: 6.5in;
+  margin: 0 auto;
+}
+
+header.title-block,
+h1.title {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 700;
+  margin-bottom: 0.25em;
+}
+
+p.author, .author {
+  text-align: center;
+  font-style: italic;
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+
+p.date, .date {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 1.5em;
+  font-size: 10.5pt;
+}
+
+.abstract {
+  margin: 1em 2em 2em 2em;
+  font-size: 10.5pt;
+}
+
+.abstract h2 {
+  text-align: center;
+  font-size: 11pt;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: none;
+}
+
+h1 {
+  font-size: 13pt;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  border-bottom: 1px solid #999;
+  padding-bottom: 0.1em;
+}
+
+h2 {
+  font-size: 12pt;
+  margin-top: 1.2em;
+  margin-bottom: 0.4em;
+}
+
+h3 {
+  font-size: 11pt;
+  margin-top: 1em;
+  margin-bottom: 0.3em;
+  font-style: italic;
+}
+
+p {
+  margin: 0.4em 0;
+  text-align: justify;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 0.8em auto;
+  font-size: 10pt;
+}
+
+th, td {
+  border: 1px solid #888;
+  padding: 4px 8px;
+  vertical-align: top;
+}
+
+th {
+  background: #eee;
+  font-weight: 600;
+  text-align: left;
+}
+
+code, pre {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 10pt;
+}
+
+pre {
+  background: #f4f4f4;
+  border: 1px solid #ccc;
+  padding: 8px;
+  white-space: pre-wrap;
+}
+
+blockquote {
+  margin: 0.5em 1em;
+  padding-left: 0.8em;
+  border-left: 3px solid #999;
+  font-style: italic;
+}
+
+ol, ul {
+  padding-left: 1.4em;
+}
+
+a {
+  color: #1a4a8a;
+  text-decoration: none;
+}
